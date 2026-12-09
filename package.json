@@ -1,0 +1,21 @@
+{
+  "name": "mootku-cafe-platform",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Mootku Cafe & Resto — Production-Ready SaaS Café Management System",
+  "scripts": {
+    "dev": "concurrently -n API,WEB -c yellow,cyan \"npm --prefix backend run dev\" \"npm --prefix frontend run dev\"",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build": "npm --prefix backend run build && npm --prefix frontend run build",
+    "build:backend": "npm --prefix backend run build",
+    "build:frontend": "npm --prefix frontend run build",
+    "seed": "npm --prefix backend run seed",
+    "start": "concurrently -n API,WEB -c yellow,cyan \"npm --prefix backend run start\" \"npm --prefix frontend run start\"",
+    "start:backend": "npm --prefix backend run start",
+    "start:frontend": "npm --prefix frontend run start"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  }
+}
