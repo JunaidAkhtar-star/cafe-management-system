@@ -1,6 +1,6 @@
 # Mootku Cafe & Resto — Smart Café Management & Ordering Platform
 
-A production-ready, full-stack SaaS Café Management System crafted for **Mootku Cafe & Resto** (*"Food For Every Mood"*, Niladri Vihar, Bhubaneswar), featuring its official panda-chef logo, an interactive multi-palette theme studio, Dark/Light mode, real-time **Socket.IO** order synchronization, **Touch POS**, **Kitchen Display System (KDS)**, **Digital QR Table Ordering**, **Inventory + Recipe Auto-Deduction**, and **Recharts Analytics**.
+A production-ready, full-stack SaaS Café Management System crafted for **Mootku Cafe & Resto** (*"Food For Every Mood"*, Niladri Vihar, Bhubaneswar), featuring its official panda-chef logo, an integrated customer ordering system, real-time kitchen display, POS, table reservations, loyalty rewards, and comprehensive role-based administration.
 
 ---
 
@@ -16,23 +16,12 @@ A production-ready, full-stack SaaS Café Management System crafted for **Mootku
 
 ## Quick Start (Local Development)
 
-### 1. Configure Environment Variables
-
-**Backend (`backend/.env`):** copy from `backend/.env.example`
-
-**Frontend (`frontend/.env.local`):** copy from `frontend/.env.example`:
-```env
-NEXT_PUBLIC_API_URL=http://localhost:5000/api
-NEXT_PUBLIC_SOCKET_URL=http://localhost:5000
-NEXT_PUBLIC_RAZORPAY_KEY_ID=rzp_test_xxxxxxxxxxxxx
-```
-
-### 2. Seed Realistic Café Data
+### 1. Seed Realistic Café Data
 ```bash
 npm run seed
 ```
 
-### 3. Run Both Servers
+### 2. Run Both Servers
 ```bash
 npm run dev
 ```
