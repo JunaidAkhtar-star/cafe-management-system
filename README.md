@@ -18,16 +18,7 @@ A production-ready, full-stack SaaS Café Management System crafted for **Mootku
 
 ### 1. Configure Environment Variables
 
-**Backend (`backend/.env`):** copy from `backend/.env.example`:
-```env
-PORT=5000
-NODE_ENV=development
-FRONTEND_URL=http://localhost:3000
-
-MONGODB_URI=mongodb+srv://<username>:<password>@cluster0.mongodb.net/mootku-cafe?retryWrites=true&w=majority
-JWT_SECRET=replace-with-a-strong-64-char-random-secret-key
-JWT_EXPIRES_IN=7d
-```
+**Backend (`backend/.env`):** copy from `backend/.env.example`
 
 **Frontend (`frontend/.env.local`):** copy from `frontend/.env.example`:
 ```env
